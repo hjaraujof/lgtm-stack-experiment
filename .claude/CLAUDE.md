@@ -247,15 +247,7 @@ The EC2 host runs the CloudWatch agent with `config/cloudwatch-agent-config.json
 - **Diagnosis**: `df -h /` shows 100% usage on the root filesystem
 - **Quick fix**: `docker system prune -a -f` to remove unused images/containers
 - **Permanent fix**: Increase disk size (see EC2 Instance Specifications above)
-- **Note**: The original 8GB default was insufficient. `main.tf` now sets 150 GB. Read the live size with `aws ec2 describe-volumes`, not from this file
-
-**NGINX Deprecation Warning**
-- **Warning**: `the "listen ... http2" directive is deprecated`
-- **Solution**: Use separate directives (already fixed in template):
-  ```nginx
-  listen 443 ssl;
-  http2 on;
-  ```
+- **Note**: `main.tf` sets a 150 GB root volume. Read the live size with `aws ec2 describe-volumes`, not from this file
 
 ### Debug Commands
 
