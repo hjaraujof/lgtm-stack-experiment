@@ -27,8 +27,7 @@ Your responsibilities:
 2. Review Loki ruler configuration in `config/loki-config.yaml`
 3. Examine Mimir ruler configuration in `config/mimir-config.yaml`
 4. Review Grafana alerting provisioning (if exists)
-5. Read `.claude/sessions/` for any active session context
-6. Build upon previous findings - do not duplicate work
+5. Build upon previous findings - do not duplicate work
 
 This ensures continuity and prevents redundant research.
 

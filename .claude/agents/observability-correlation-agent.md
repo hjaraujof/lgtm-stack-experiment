@@ -27,8 +27,7 @@ Your responsibilities:
 2. Review datasource configuration: `config/grafana/provisioning/datasources/datasources.yaml`
 3. Examine OTel Collector config: `config/otel-collector-config.yaml`
 4. Review Tempo metrics generator: `config/tempo-config.yaml`
-5. Read `.claude/sessions/` for any active session context
-6. Build upon previous findings - do not duplicate work
+5. Build upon previous findings - do not duplicate work
 
 This ensures continuity and prevents redundant research.
 

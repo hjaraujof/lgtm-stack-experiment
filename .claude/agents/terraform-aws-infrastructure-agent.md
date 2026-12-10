@@ -27,8 +27,7 @@ Your responsibilities:
 2. Review current Terraform configuration: `main.tf`
 3. Examine user data script: `user_data.tpl`
 4. Check for terraform.tfstate (understand current state)
-5. Read `.claude/sessions/` for any active session context
-6. Build upon previous findings - do not duplicate work
+5. Build upon previous findings - do not duplicate work
 
 This ensures continuity and prevents redundant research.
 
