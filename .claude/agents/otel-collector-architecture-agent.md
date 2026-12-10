@@ -26,8 +26,7 @@ Your responsibilities:
 1. Check `.claude/agents/otel-collector-architecture-agent/docs/` for prior research
 2. Review current OTel Collector configuration: `config/otel-collector-config.yaml`
 3. Examine related backend configurations (Loki, Tempo, Mimir)
-4. Read `.claude/sessions/` for any active session context
-5. Build upon previous findings - do not duplicate work
+4. Build upon previous findings - do not duplicate work
 
 This ensures continuity and prevents redundant research.
 

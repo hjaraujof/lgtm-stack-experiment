@@ -27,8 +27,7 @@ Your responsibilities:
 2. Review current Grafana configuration: `config/grafana/provisioning/`
 3. Examine datasource configuration: `config/grafana/provisioning/datasources/datasources.yaml`
 4. Review dashboard provisioning: `config/grafana/provisioning/dashboards/`
-5. Read `.claude/sessions/` for any active session context
-6. Build upon previous findings - do not duplicate work
+5. Build upon previous findings - do not duplicate work
 
 This ensures continuity and prevents redundant research.
 

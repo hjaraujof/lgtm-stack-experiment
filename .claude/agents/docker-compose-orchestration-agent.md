@@ -26,8 +26,7 @@ Your responsibilities:
 1. Check `.claude/agents/docker-compose-orchestration-agent/docs/` for prior research
 2. Review current Docker Compose: `docker-compose.yml`
 3. Examine service configurations in `config/`
-4. Read `.claude/sessions/` for any active session context
-5. Build upon previous findings - do not duplicate work
+4. Build upon previous findings - do not duplicate work
 
 This ensures continuity and prevents redundant research.
 
